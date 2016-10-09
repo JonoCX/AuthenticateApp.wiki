@@ -1,3 +1,5 @@
+# **Using Social Network Analysis to Manage Access Control**
+
 This projects aim is to perform social network analysis of a given user to determine if they are able to be given access to an arbitrary resource.
 
 ## Introduction
